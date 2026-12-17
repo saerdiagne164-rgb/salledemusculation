@@ -1,48 +1,253 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio</title>
+
+    <meta name="description" content="Découvrez les compétences de Saer Diagne en HTML, CSS, JavaScript et Git.">
+
+    <title>Mes compétences | Saer Diagne</title>
+
     <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
-   <header>
-    <h6 id="head_nom">SAER DIAGNE</h6>
-    <ul id="menu">
-        <li><a href="../index.html">Acceuil</a></li>
-        <li><a href="a propos.html">a propos</a></li>
-        <li><a href="competence.html">competence</a></li>
-        <li><a href="projet.html">projet</a></li>
-        <li><a href="Contact.html">contact</a></li>
-    </ul>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            SAER<span> DIAGNE</span>
+        </a>
+
+        <nav class="navbar" aria-label="Navigation principale">
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="a_propos.html">À propos</a></li>
+                <li><a href="competence.html" class="active">Compétences</a></li>
+                <li><a href="projet.html">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
     </header>
+
     <main>
-        <h1>COMPETENCE</h1>
-<Section id="bloc_comp">
-    <div>
-        <h2>HTML</h2>
-        <p class="p_competence">Je suis un jeune étudiant passionné par l’informatique, le développement web et le design graphique. Je suis une personne ambitieuse, motivée et créative, toujours prête à apprendre de nouvelles compétences et à relever de nouveaux défis. Mon objectif est de développer mes connaissances, acquérir de l’expérience et réussir professionnellement.</p>
-    </div>
-    <div>
-        <h2>CSS</h2>
-        <p class="p_competence">CSS (Cascading Style Sheets)** est un langage utilisé pour mettre en forme et embellir les pages web. Il permet de modifier les couleurs, les polices, les tailles, les espacements, les arrière-plans et la disposition des éléments. Le CSS travaille avec le HTML pour rendre un site web plus beau, moderne et agréable à utiliser.</p>
-    </div>
-    <div>
-        <h2 >JAVASCRIPT</h2>
-        <p class="p_competence">JavaScript est un langage de programmation utilisé pour rendre les pages web interactives et dynamiques. Il permet d'ajouter des fonctionnalités comme les boutons cliquables, les menus déroulants, les animations, les formulaires interactifs et les messages automatiques. Il travaille avec HTML et CSS pour créer des sites web modernes et fonctionnels.</p>
-    </div>
-    <div>
-        <h2>GIT</h2>
-        <p class="p_competence">Git est un outil de gestion de versions utilisé par les développeurs pour suivre les modifications apportées à un projet informatique. Il permet d'enregistrer les différentes versions du code, de revenir à une ancienne version et de travailler à plusieurs sur un même projet sans perdre les modifications.</p>
-    </div>
-</Section>
+
+        <!-- INTRODUCTION -->
+        <section class="skills-hero">
+
+            <span class="section-label">MON SAVOIR-FAIRE</span>
+
+            <h1>Mes <span>Compétences</span></h1>
+
+            <p>
+                Découvrez les technologies et les outils que j'apprends
+                et que j'utilise progressivement dans mes projets
+                de développement web.
+            </p>
+
+        </section>
+
+        <!-- COMPETENCES -->
+        <section class="skills-section">
+
+            <div class="skills-heading">
+                <h2>Mes compétences techniques</h2>
+
+                <p>
+                    Je développe mes connaissances à travers la pratique,
+                    les exercices et la réalisation de projets.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <!-- HTML -->
+                <article class="skill-card">
+
+                    <div class="skill-top">
+                        <div class="skill-icon html-icon">5</div>
+                        <span class="skill-number">01</span>
+                    </div>
+
+                    <h3>HTML</h3>
+
+                    <p>
+                        HTML est un langage de balisage qui permet
+                        de structurer le contenu d'une page web :
+                        les titres, les paragraphes, les images,
+                        les liens et les formulaires.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-level-info">
+                            <span>Niveau d'apprentissage</span>
+                            <span>Débutant</span>
+                        </div>
+
+                        <div class="skill-progress">
+                            <div class="progress-bar html-progress"></div>
+                        </div>
+                    </div>
+
+                </article>
+
+                <!-- CSS -->
+                <article class="skill-card">
+
+                    <div class="skill-top">
+                        <div class="skill-icon css-icon">3</div>
+                        <span class="skill-number">02</span>
+                    </div>
+
+                    <h3>CSS</h3>
+
+                    <p>
+                        CSS permet de personnaliser l'apparence des
+                        pages web. Il sert à gérer les couleurs,
+                        les polices, les espacements, les animations
+                        et la disposition des éléments.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-level-info">
+                            <span>Niveau d'apprentissage</span>
+                            <span>Débutant</span>
+                        </div>
+
+                        <div class="skill-progress">
+                            <div class="progress-bar css-progress"></div>
+                        </div>
+                    </div>
+
+                </article>
+
+                <!-- JAVASCRIPT -->
+                <article class="skill-card">
+
+                    <div class="skill-top">
+                        <div class="skill-icon js-icon">JS</div>
+                        <span class="skill-number">03</span>
+                    </div>
+
+                    <h3>JavaScript</h3>
+
+                    <p>
+                        JavaScript est un langage de programmation
+                        qui permet de rendre les sites web interactifs.
+                        Il permet de créer des événements, de manipuler
+                        le DOM et de gérer les formulaires.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-level-info">
+                            <span>Niveau d'apprentissage</span>
+                            <span>Débutant</span>
+                        </div>
+
+                        <div class="skill-progress">
+                            <div class="progress-bar js-progress"></div>
+                        </div>
+                    </div>
+
+                </article>
+
+                <!-- GIT -->
+                <article class="skill-card">
+
+                    <div class="skill-top">
+                        <div class="skill-icon git-icon">G</div>
+                        <span class="skill-number">04</span>
+                    </div>
+
+                    <h3>Git</h3>
+
+                    <p>
+                        Git est un outil de gestion de versions.
+                        Il permet de suivre les modifications du code,
+                        de sauvegarder les étapes d'un projet et
+                        de retrouver les versions précédentes.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-level-info">
+                            <span>Niveau d'apprentissage</span>
+                            <span>Débutant</span>
+                        </div>
+
+                        <div class="skill-progress">
+                            <div class="progress-bar git-progress"></div>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- OBJECTIF -->
+        <section class="skills-goal">
+
+            <div class="goal-content">
+
+                <span class="section-label">MON OBJECTIF</span>
+
+                <h2>Apprendre, pratiquer et progresser.</h2>
+
+                <p>
+                    Mon ambition est de renforcer mes compétences,
+                    découvrir de nouvelles technologies et réaliser
+                    des projets web de plus en plus professionnels.
+                </p>
+
+                <a href="projet.html" class="btn-primary">
+                    Voir mes projets →
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
-    <footer>
-        Saer Diagne
-        copyright@2026
-        <a href="https://www.pinterest.com/">pinterest</a>
-        <a href="https://www.instagram.com/">instagram</a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h3>SAER DIAGNE</h3>
+                <p>Créativité et passion du numérique.</p>
+            </div>
+
+            <div class="footer-social">
+
+                <a href="https://www.pinterest.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Pinterest
+                </a>
+
+                <a href="https://www.instagram.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span class="current-year">2026</span>
+            Saer Diagne — Tous droits réservés.
+        </div>
+
     </footer>
+
+    <script src="../js/script.js"></script>
+
 </body>
 </html>

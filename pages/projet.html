@@ -1,57 +1,244 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio</title>
+
+    <meta name="description" content="Découvrez les projets réalisés par Saer Diagne en développement web et design.">
+
+    <title>Mes projets | Saer Diagne</title>
+
     <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
-    <header>
-    <h6 id="head_nom">SAER DIAGNE</h6>
-    <ul id="menu">
-        <li><a href="../index.html">Acceuil</a></li>
-        <li><a href="a propos.html">a propos</a></li>
-        <li><a href="competence.html">competence</a></li>
-        <li><a href="projet.html">projet</a></li>
-        <li><a href="Contact.html">contact</a></li>
-    </ul>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            SAER<span> DIAGNE</span>
+        </a>
+
+        <nav class="navbar" aria-label="Navigation principale">
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="a_propos.html">À propos</a></li>
+                <li><a href="competence.html">Compétences</a></li>
+                <li><a href="projet.html" class="active">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
     </header>
+
     <main>
-    
-        <h1>PROJET</h1>
-        <section id="projet">
-        <div>
-            <h2>mini site fast food</h2>
-            <p>Bienvenue dans notre fast-food, un espace convivial où la qualité, la rapidité et le goût sont au rendez-vous. Nous proposons une variété de délicieux repas, notamment des burgers, des pizzas, des sandwichs et des frites, préparés avec des ingrédients frais et soigneusement sélectionnés. Notre objectif est de satisfaire nos clients en leur offrant des plats savoureux, un service rapide et un accueil chaleureux.</p>
-                 <img class="projet_image" src="../images/fast food.jpg"alt="fast-food">
-            <form >
-            <button type="submit">pour voir</button>
-            </form>
-    </div>
-    <div>
-            <h2>salle musculation</h2>
-            <p>Bienvenue dans notre salle de musculation, un espace dédié au sport, à la santé et au bien-être. Nous mettons à votre disposition des équipements modernes et adaptés à tous les niveaux pour vous aider à développer votre force, améliorer votre condition physique et atteindre vos objectifs. Notre mission est de vous accompagner dans votre transformation physique grâce à un environnement motivant, un encadrement de qualité et une ambiance conviviale.</p>
-            <img class="projet_image" src="../images/salle musculation.jpg" alt="Salle musculation">
-            <form>
-            <button type="submit">pour voir</button>
-            </form>
-    </div>
-    <div>
-            <h2>Sunu marchét</h2>
-            <p>Bienvenue chez Sunu Marché, votre espace commercial dédié à la vente de produits de qualité à des prix accessibles. Nous mettons à votre disposition une large gamme de produits pour répondre à vos besoins quotidiens. Notre priorité est de satisfaire nos clients grâce à un bon accueil, des prix compétitifs et un service rapide et fiable. Sunu Marché, votre satisfaction est notre priorité !</p>
-            <img class="projet_image" src="../images/sunu marché.jpg" alt="Sunu marché">
-            <form>
-            <button type="submit">pour voir</button>
-        </form>
-    </div>
-</section>
+
+        <!-- INTRODUCTION -->
+        <section class="projects-hero">
+
+            <span class="section-label">MON PORTFOLIO</span>
+
+            <h1>Mes <span>Projets</span></h1>
+
+            <p>
+                Découvrez quelques projets que j'ai réalisés ou développés
+                dans le cadre de mon apprentissage et de ma passion pour
+                le développement web et le design graphique.
+            </p>
+
+        </section>
+
+        <!-- LISTE DES PROJETS -->
+        <section class="projects-section">
+
+            <div class="projects-grid">
+
+                <!-- PROJET 1 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="../images/fast food.jpg"
+                            alt="Aperçu du projet mini-site Fast Food"
+                            loading="lazy"
+                        >
+
+                        <span class="project-category">Développement web</span>
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-number">PROJET 01</span>
+
+                        <h2>Mini-site Fast Food</h2>
+
+                        <p>
+                            Création d'un site vitrine pour un fast-food.
+                            Le site présente différents repas comme les
+                            burgers, les pizzas, les sandwichs et les frites.
+                            L'objectif est de mettre en valeur les produits
+                            et de proposer une expérience agréable aux visiteurs.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Design web</span>
+                        </div>
+
+                        <a href="#" class="project-button"
+                           aria-label="Voir le projet Fast Food">
+                            Découvrir le projet
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJET 2 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="../images/salle musculation.jpg"
+                            alt="Aperçu du projet salle de musculation"
+                            loading="lazy"
+                        >
+
+                        <span class="project-category">Site vitrine</span>
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-number">PROJET 02</span>
+
+                        <h2>Salle de musculation</h2>
+
+                        <p>
+                            Conception d'un site de présentation d'une salle
+                            de sport. Il met en avant les équipements,
+                            les activités et les services proposés pour
+                            accompagner les personnes dans leurs objectifs sportifs.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Responsive</span>
+                        </div>
+
+                        <a href="#" class="project-button"
+                           aria-label="Voir le projet salle de musculation">
+                            Découvrir le projet
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJET 3 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="../images/sunu marché.jpg"
+                            alt="Aperçu du projet Sunu Marché"
+                            loading="lazy"
+                        >
+
+                        <span class="project-category">Site commercial</span>
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-number">PROJET 03</span>
+
+                        <h2>Sunu Marché</h2>
+
+                        <p>
+                            Réalisation d'un projet de site commercial
+                            consacré à la présentation de produits du quotidien.
+                            L'objectif est de faciliter la découverte des produits
+                            et de valoriser une expérience d'achat simple et pratique.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Interface web</span>
+                        </div>
+
+                        <a href="#" class="project-button"
+                           aria-label="Voir le projet Sunu Marché">
+                            Découvrir le projet
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- APPEL À L'ACTION -->
+        <section class="projects-cta">
+
+            <h2>Vous avez un projet en tête ?</h2>
+
+            <p>
+                Je suis disponible pour échanger autour de vos idées
+                et de vos projets numériques.
+            </p>
+
+            <a href="contact.html" class="btn-primary">
+                Me contacter
+            </a>
+
+        </section>
+
     </main>
-    <footer>
-        Saer Diagne
-        copyright@2026
-        <a href="https://www.pinterest.com/">pinterest</a>
-        <a href="https://www.instagram.com/">instagram</a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h3>SAER DIAGNE</h3>
+                <p>Créativité et passion du numérique.</p>
+            </div>
+
+            <div class="footer-social">
+
+                <a href="https://www.pinterest.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Pinterest
+                </a>
+
+                <a href="https://www.instagram.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span class="current-year">2026</span>
+            Saer Diagne — Tous droits réservés.
+        </div>
+
     </footer>
+
+    <script src="../js/script.js"></script>
+
 </body>
 </html>
