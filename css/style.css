@@ -1,0 +1,201 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+/* header */
+header{
+   display: flex;
+   flex-direction: row; 
+   justify-content: space-between;
+   height: 70px;
+   background-color: rgb(93, 93, 214);
+   align-items: center;
+   padding-left:10PX;
+   padding-right:10PX;
+}
+#menu{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: brown;
+}
+#head_nom{
+    color: aliceblue;
+    font-size:18px;
+}
+
+/* page acceuil */
+h1{
+    text-align: center;
+    color: rgb(14, 14, 24);
+    text-transform: uppercase;
+    margin-top:18px;
+}
+h2{
+    text-align: center;
+    color: rgb(72, 72, 89);
+}
+#section1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: antiquewhite;
+    
+}
+#bloc_formation{
+    width:70%;
+    padding: 10px;
+    
+}
+#b_presentation{
+    text-align: justify;
+}
+#bloc_image img{
+  border: 1px solid rgb(194, 192, 192);
+  border-radius: 15px;
+  margin: 5px;
+}
+ul{
+    list-style:circle;
+    text-transform: uppercase;
+    margin-left:10px;
+
+}
+h3{
+  text-align: center;  
+  color: rgb(48, 48, 76);
+}
+#P_form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+#P_form button{
+    background-color: rgb(72, 72, 89);;
+    color: aliceblue;
+    width:80px;
+    margin-top: 20px;
+    border:1px solid ;
+    border-radius: 50px;
+     height: 50px;
+}
+
+footer{
+    height: 70px;
+   background-color: rgb(93, 93, 214);
+   color: aliceblue;
+   gap:10px;
+   margin-top:20px;
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: center;
+}
+footer a{
+    color: aliceblue;
+}
+/* a propos */
+#a_propos{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 9px;
+    padding: 10px;
+    margin: 10px;
+    gap:10px;
+   
+}
+.b_apropos{
+    background-color:antiquewhite ;
+    text-align: justify;
+    padding: 10px;
+}
+.b_apropos h2{
+    text-transform:uppercase ;
+}
+#bloc_comp{
+    display: flex;
+    flex-direction: row;
+    text-align: justify;
+}
+#bloc_comp div{
+    background-color:antiquewhite ;
+    border: 1px solid black;
+    margin: 10px;
+}
+
+.p_competence{
+    padding: 10px;
+    gap:10px;
+}
+/* projet  */
+#projet{
+    display: flex;
+    flex-direction: row;
+    text-align: justify;
+   
+
+}
+#projet div{
+    background-color:antiquewhite ;
+    border: 1px solid black;
+    margin: 10px;
+
+}
+#projet h2{
+    text-transform: uppercase;
+     gap:15px;
+    padding-bottom: 10px;
+}
+.projet_image{
+    display: flex;
+    width:300px;
+    height: 150px;
+   display: block;
+   margin-inline: auto;
+}
+p{
+    padding-bottom: 15px;
+}
+button{
+    text-align: center;
+    background-color: rgb(56, 56, 85);
+    height: 40px;
+    width: 80px;
+    margin: 10px;
+    color: aliceblue;
+    display: block;
+    margin-inline: auto;
+    
+}
+/* contact */
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+}
+#button{
+    text-align: center;
+    background-color: rgb(56, 56, 85);
+    height: 30px;
+    width:50px;
+}
+#lien{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    color: rgb(56, 56, 85);
+    gap: 15px;
+    margin-top: 10px;
+    
+}
